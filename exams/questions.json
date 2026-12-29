@@ -1,0 +1,1536 @@
+{
+  "version": 2,
+  "papers": [
+    {
+      "id": "final-1",
+      "file": "exams/archive/final-1.jpeg",
+      "title": "Final · Görsel 1",
+      "exam": "final"
+    },
+    {
+      "id": "final-2",
+      "file": "exams/archive/final-2.jpeg",
+      "title": "Final · Görsel 2",
+      "exam": "final"
+    },
+    {
+      "id": "final-2025-aciklamali",
+      "file": "exams/archive/final-2025-aciklamali.md",
+      "title": "2 Haziran 2025 · Açıklamalı final metni",
+      "exam": "final"
+    },
+    {
+      "id": "final-2025-sorular",
+      "file": "exams/archive/final-2025-sorular.md",
+      "title": "2 Haziran 2025 · Final soruları",
+      "exam": "final"
+    },
+    {
+      "id": "final-2025",
+      "file": "exams/archive/final-2025.pdf",
+      "title": "2 Haziran 2025 · Açıklamalı final PDF",
+      "exam": "final"
+    },
+    {
+      "id": "vize-20250321-wa0033",
+      "file": "exams/archive/vize-20250321-wa0033.jpg",
+      "title": "Vize · Görsel WA0033",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250321-wa0034",
+      "file": "exams/archive/vize-20250321-wa0034.jpg",
+      "title": "Vize · Görsel WA0034",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250321-wa0035",
+      "file": "exams/archive/vize-20250321-wa0035.jpg",
+      "title": "Vize · Görsel WA0035",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250321-wa0036",
+      "file": "exams/archive/vize-20250321-wa0036.jpg",
+      "title": "Vize · Görsel WA0036",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250321-wa0037",
+      "file": "exams/archive/vize-20250321-wa0037.jpg",
+      "title": "Vize · Görsel WA0037",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250321-wa0038",
+      "file": "exams/archive/vize-20250321-wa0038.jpg",
+      "title": "Vize · Görsel WA0038",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250321-wa0039",
+      "file": "exams/archive/vize-20250321-wa0039.jpg",
+      "title": "Vize · Görsel WA0039",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250321-wa0040",
+      "file": "exams/archive/vize-20250321-wa0040.jpg",
+      "title": "Vize · Görsel WA0040",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250323-wa0015",
+      "file": "exams/archive/vize-20250323-wa0015.jpg",
+      "title": "Vize · Görsel WA0015",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250323-wa0016",
+      "file": "exams/archive/vize-20250323-wa0016.jpg",
+      "title": "Vize · Görsel WA0016",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250323-wa0017",
+      "file": "exams/archive/vize-20250323-wa0017.jpg",
+      "title": "Vize · Görsel WA0017",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-20250323-wa0018",
+      "file": "exams/archive/vize-20250323-wa0018.jpg",
+      "title": "Vize · Görsel WA0018",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-notlari",
+      "file": "exams/archive/vize-notlari.md",
+      "title": "Vize çalışma notları",
+      "exam": "practice"
+    },
+    {
+      "id": "vize-test",
+      "file": "exams/archive/vize-test.docx",
+      "title": "Vize çalışması · Haftalık test",
+      "exam": "practice"
+    }
+  ],
+  "sources": {
+    "final-1": "Final · Görsel 1",
+    "final-2": "Final · Görsel 2",
+    "final-2025-aciklamali": "2 Haziran 2025 · Açıklamalı final metni",
+    "final-2025-sorular": "2 Haziran 2025 · Final soruları",
+    "final-2025": "2 Haziran 2025 · Açıklamalı final PDF",
+    "vize-20250321-wa0033": "Vize · Görsel WA0033",
+    "vize-20250321-wa0034": "Vize · Görsel WA0034",
+    "vize-20250321-wa0035": "Vize · Görsel WA0035",
+    "vize-20250321-wa0036": "Vize · Görsel WA0036",
+    "vize-20250321-wa0037": "Vize · Görsel WA0037",
+    "vize-20250321-wa0038": "Vize · Görsel WA0038",
+    "vize-20250321-wa0039": "Vize · Görsel WA0039",
+    "vize-20250321-wa0040": "Vize · Görsel WA0040",
+    "vize-20250323-wa0015": "Vize · Görsel WA0015",
+    "vize-20250323-wa0016": "Vize · Görsel WA0016",
+    "vize-20250323-wa0017": "Vize · Görsel WA0017",
+    "vize-20250323-wa0018": "Vize · Görsel WA0018",
+    "vize-notlari": "Vize çalışma notları",
+    "vize-test": "Vize çalışması · Haftalık test"
+  },
+  "topics": [
+    {
+      "id": "cepheler",
+      "title": "Cephelerden Mudanya’ya",
+      "lesson": "cepheler"
+    },
+    {
+      "id": "lozan",
+      "title": "Lozan’da çözülen ve ertelenen sorunlar",
+      "lesson": "lozan"
+    },
+    {
+      "id": "cumhuriyet",
+      "title": "Meclisten kabineye, tek partiden muhalefete",
+      "lesson": "cumhuriyet"
+    },
+    {
+      "id": "dis-politika",
+      "title": "Lozan sonrasında dış politika",
+      "lesson": "dis-politika"
+    },
+    {
+      "id": "ilkeler",
+      "title": "İnkılapları altı ilkeyle okumak",
+      "lesson": "ilkeler"
+    },
+    {
+      "id": "savas",
+      "title": "İnönü döneminde savaş ve ekonomi",
+      "lesson": "savas"
+    },
+    {
+      "id": "secimler",
+      "title": "Dörtlü Takrir’den 27 Mayıs’a",
+      "lesson": "secimler"
+    }
+  ],
+  "groups": [
+    {
+      "id": "alistirma",
+      "title": "Alıştırmalar",
+      "exam": "practice"
+    },
+    {
+      "id": "test",
+      "title": "Haftalık test",
+      "exam": "practice"
+    },
+    {
+      "id": "final",
+      "title": "2025 final derlemesi",
+      "exam": "final",
+      "note": "Yanıtlar arşivdeki işaretlemelerdir. Resmî cevap anahtarı doğrulanmadı."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cepheler-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Düzenli ordunun Batı Cephesi’ndeki ilk zaferi hangisidir?",
+      "options": [
+        "Sakarya",
+        "I. İnönü",
+        "Büyük Taarruz"
+      ],
+      "answer": 1,
+      "why": "İnönü zaferi Ocak 1921’de, Sakarya aynı yılın sonbaharında gerçekleşti."
+    },
+    {
+      "id": "cepheler-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Hangi gelişme Doğu Trakya’da yeni bir cephe açma ihtiyacını giderdi?",
+      "options": [
+        "Gümrü Antlaşması",
+        "Londra Konferansı",
+        "Mudanya Ateşkesi"
+      ],
+      "answer": 2,
+      "why": "Mudanya tahliye ve devir koşullarını belirledi."
+    },
+    {
+      "id": "lozan-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "lozan"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Lozan’da açık kalan hangi konu İngiltere ile görüşüldü?",
+      "options": [
+        "Musul",
+        "Karaağaç",
+        "Kapitülasyonlar"
+      ],
+      "answer": 0,
+      "why": "Musul, Irak sınırı görüşmelerine bırakıldı."
+    },
+    {
+      "id": "lozan-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "lozan"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Saltanatın kaldırılması Lozan heyetini nasıl etkiledi?",
+      "options": [
+        "Boğazlar komisyonunu kaldırdı",
+        "Temsilde ikiliği giderdi",
+        "Musul sınırını çizdi"
+      ],
+      "answer": 1,
+      "why": "İstanbul hükümetinin ayrı heyet gönderme zemini ortadan kalktı."
+    },
+    {
+      "id": "cumhuriyet-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "cumhuriyet"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "1923 hükümet krizine hangi kurumsal çözüm getirildi?",
+      "options": [
+        "İki meclisli yapı",
+        "Doğrudan cumhurbaşkanı seçimi",
+        "Kabine sistemi"
+      ],
+      "answer": 2,
+      "why": "Başvekilin bakanları belirlemesi ekip kurmayı kolaylaştırdı."
+    },
+    {
+      "id": "cumhuriyet-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "cumhuriyet"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Hangi olay diğer ikisinden önce gerçekleşti?",
+      "options": [
+        "Saltanatın kaldırılması",
+        "Halifeliğin kaldırılması",
+        "Cumhuriyetin ilanı"
+      ],
+      "answer": 0,
+      "why": "Saltanat 1922’de kaldırıldı, diğer iki olay 1924 ve 1923 tarihlidir."
+    },
+    {
+      "id": "dis-politika-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Montrö talebini hangi gelişme güçlendirdi?",
+      "options": [
+        "Aşarın kaldırılması",
+        "Avrupa’da silahlanma",
+        "Halifeliğin kaldırılması"
+      ],
+      "answer": 1,
+      "why": "Silahsız bölge artan askerî tehdit karşısında savunmasız kalabilirdi."
+    },
+    {
+      "id": "dis-politika-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Hangi ikili Balkan Antantı’nda Türkiye ile birlikte yer aldı?",
+      "options": [
+        "Irak ve İran",
+        "İran ve Afganistan",
+        "Yunanistan ve Romanya"
+      ],
+      "answer": 2,
+      "why": "Romanya ve Yunanistan Balkan sınır düzeninin korunmasına katıldı."
+    },
+    {
+      "id": "ilkeler-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Unvanlardan doğan ayrıcalıkların kaldırılması hangi ilkeye en doğrudan örnektir?",
+      "options": [
+        "Halkçılık",
+        "Devletçilik",
+        "Milliyetçilik"
+      ],
+      "answer": 0,
+      "why": "İpucu yurttaşlar arasındaki statü farkının azaltılmasıdır."
+    },
+    {
+      "id": "ilkeler-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Aile hukukunun ortak medeni kurallara bağlanması hangi alanda bir inkılaptır?",
+      "options": [
+        "Tarım",
+        "Hukuk",
+        "Dış politika"
+      ],
+      "answer": 1,
+      "why": "Medeni Kanun evlilik ve miras gibi özel hukuk konularını düzenler."
+    },
+    {
+      "id": "savas-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "savas"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Savaş döneminde hükümetin üretimi yönlendirme yetkisini hangi düzenleme genişletti?",
+      "options": [
+        "Varlık Vergisi",
+        "Kabotaj Kanunu",
+        "Millî Korunma Kanunu"
+      ],
+      "answer": 2,
+      "why": "Millî Korunma Kanunu üretim ve fiyatlara müdahale imkânı tanıdı."
+    },
+    {
+      "id": "savas-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "savas"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "Seferberlik tarımsal arzı nasıl azaltabilir?",
+      "options": [
+        "İş gücünü silah altına alarak",
+        "Ekim alanlarını artırarak",
+        "Tohum verimini yükselterek"
+      ],
+      "answer": 0,
+      "why": "Çalışanların askere alınması hasat için daha az emek bırakır."
+    },
+    {
+      "id": "secimler-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "1950’de oy ve sandalye oranlarını birbirinden uzaklaştırabilen unsur hangisidir?",
+      "options": [
+        "Gizli oy",
+        "Liste çoğunluğu",
+        "Açık sayım"
+      ],
+      "answer": 1,
+      "why": "Çevrede birinci olan liste tüm sandalyeleri alabiliyordu."
+    },
+    {
+      "id": "secimler-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "Alıştırma · ATA 102 slaytları",
+      "stem": "DP döneminin son aylarında muhalefeti inceleyen kurul hangisidir?",
+      "options": [
+        "Boğazlar Komisyonu",
+        "Kurucu Meclis",
+        "Tahkikat Komisyonu"
+      ],
+      "answer": 2,
+      "why": "Tahkikat Komisyonu 1960’ta TBMM bünyesinde kuruldu."
+    },
+    {
+      "id": "final-2025-sorular-1",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "cumhuriyet"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 1",
+      "stem": "Aşağıdakilerden hangisi 1924 Anayasası’nda yapılan değişiklikler içerisinde yer almaz?",
+      "options": [
+        "Anayasadan “Devletin dini İslam’dır” ibaresi çıkarılmıştır.",
+        "Kadınlara seçme ve seçilme (1934) hakkı verilmiştir.",
+        "Yönetim şekli olarak Cumhuriyet benimsenmiştir.",
+        "Atatürk ilkeleri anayasaya eklenmiştir.",
+        "Anayasa’nın dili sadeleştirilmiştir."
+      ],
+      "answer": 2,
+      "why": "Arşiv metninde işaretli seçenek: Yönetim şekli olarak Cumhuriyet benimsenmiştir.",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-2",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 2",
+      "stem": "Aşağıdakilerden hangisi Atatürk Dönemi’nde yapılan yeniliklerden biri değildir?",
+      "options": [
+        "Köy Enstitülerinin kurulması",
+        "Soyadı Kanununun çıkarılması",
+        "Şapka İnkılabının yapılması",
+        "Medeni Kanun’un çıkarılması",
+        "Tevhid-i Tedrisat Kanunun çıkarılması"
+      ],
+      "answer": 0,
+      "why": "Arşiv metninde işaretli seçenek: Köy Enstitülerinin kurulması",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-3",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 3",
+      "stem": "Soyadı Kanunu’nun çıkarıldığı 1934 yılı içerisinde kabul edilen bir başka kanunla; toplumda ayrıcalık belirten ağa, hacı, hafız, hoca, molla, efendi, paşa vb. unvanlar yasaklanmıştır. Bu durum Türkiye’de aşağıdakilerden hangisinin sağlanmaya çalışıldığını göstermektedir?",
+      "options": [
+        "Ayrıcalıksız, karışmış ve kaynaşmış eşitlikçi bir toplum oluşturmak",
+        "Siyasi çekişmelerden uzak bir yapıya kavuşmak",
+        "Avrupa’yla kültürel ilişkileri kolaylaştırmak",
+        "Meclis’te görüş ayrılıklarını önlemeye çalışmak",
+        "Eğitim-öğretim konusunda modern devletlerin seviyesine ulaşmak"
+      ],
+      "answer": 0,
+      "why": "Arşiv metninde işaretli seçenek: Ayrıcalıksız, karışmış ve kaynaşmış eşitlikçi bir toplum oluşturmak",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-4",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 4",
+      "stem": "Aşağıdakilerden hangisi sosyal alanda yapılan inkılaplar arasında yer almaz?",
+      "options": [
+        "Şapka Kanunu’nun çıkarılması",
+        "Tekke ve Zaviyelerin kapatılması",
+        "Tevhid-i Tedrisat Kanunu’nun kabul edilmesi",
+        "Hafta tatilinin pazar günü olması",
+        "Soyadı Kanunu’nun çıkarılması"
+      ],
+      "answer": 2,
+      "why": "Arşiv metninde işaretli seçenek: Tevhid-i Tedrisat Kanunu’nun kabul edilmesi",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-5",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 5",
+      "stem": "Cumhuriyet döneminde meydana gelen; I. Çok partili sisteme geçilmesi II. Aşar vergisinin kaldırılması III. Karma eğitim sistemine geçilmesi IV. Medreselerin kapatılması gelişmelerinden hangileri halkçılık anlayışıyla doğrudan ilgilidir?",
+      "options": [
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "III ve IV",
+        "II ve IV"
+      ],
+      "answer": 2,
+      "why": "Arşiv metninde işaretli seçenek: II ve III",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-6",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "savas"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 6",
+      "stem": "Dünya Savaşı döneminde 1942 yılında Cumhurbaşkanı İsmet İnönü zamanında çıkarılan savaş ortamından dolayı artan bütçe masraflarına kaynak bulmak, enflasyon ve karaborsayı azaltmak, ülkenin içinde bulunduğu ekonomik sıkıntıları gidermek, olağanüstü savaş koşullarının yarattığı yüksek kazançların ve servetlerin vergilendirilmesini amaçlayan kanun aşağıdakilerden hangisidir?",
+      "options": [
+        "Varlık Vergisi Kanunu",
+        "Çiftçiyi Topraklandırma Kanunu",
+        "Köy Enstitülerinin Kurulması Kanunu",
+        "Ekmeğin Karne ile Satılması Kanunu",
+        "Milli Korunma Kanunu"
+      ],
+      "answer": 0,
+      "why": "Arşiv metninde işaretli seçenek: Varlık Vergisi Kanunu",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-7",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 7",
+      "stem": "Aşağıdakilerden hangisi Türkiye'nin çok partili hayata geçmesine katkı sağlayan etkenlerden biri değildir?",
+      "options": [
+        "Ülkede siyasi iktidara karşı memnuniyetsizliğin artması",
+        "Sovyet Rusya ile ilişkilerin gelişmesi bakımından çok partili siyasetin önemli olması",
+        "II. Dünya Savaşı sonrasında tek partili idarelerin gözden düşmesi",
+        "Sovyet Rusya ile ilişkilerin bozulması",
+        "II. Dünya Savaşı sonrasında Türkiye'nin tercihini Batı ülkelerinden yana yapması"
+      ],
+      "answer": 1,
+      "why": "Arşiv metninde işaretli seçenek: Sovyet Rusya ile ilişkilerin gelişmesi bakımından çok partili siyasetin önemli olması",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-8",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "savas"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 8",
+      "stem": "Anlamı şef, lider, yol gösterici olan “Führer” unvanı hangi tarihî şahsiyete verilmiştir?",
+      "options": [
+        "Mussolini",
+        "Stalin",
+        "Saddam Hüseyin",
+        "Hitler",
+        "Lenin"
+      ],
+      "answer": 3,
+      "why": "Arşiv metninde işaretli seçenek: Hitler",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-9",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "savas"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 9 / 2 Haziran 2025 · Açıklamalı final metni · Soru 15 · ATA.pdf s. 7",
+      "stem": "Aşağıdakilerden hangisi II. Dünya Savaşı’nın sonuçlarından biri değildir?",
+      "options": [
+        "ABD savaş sonrasında kurulan düzenin en önemli aktörü oldu.",
+        "Dünya barışını korumak için Milletler Cemiyeti kuruldu.",
+        "Nazizm, faşizm gibi totaliter rejimler yıkıldı.",
+        "Japonya’ya atılan atom bombalarıyla binlerce sivil katledildi.",
+        "Almanya, Doğu ve Batı Almanya olarak ikiye ayrıldı."
+      ],
+      "answer": 1,
+      "why": "Arşiv metninde işaretli seçenek: Dünya barışını korumak için Milletler Cemiyeti kuruldu.",
+      "paper": "exams/archive/final-2025.pdf#page=7",
+      "sources": [
+        "final-2025-sorular",
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-10",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 10",
+      "stem": "Aşağıdakilerden hangisi 27 Mayıs 1960’ta ordunun yönetime müdahale etmesinin sebepleri arasındadır?",
+      "options": [
+        "Kara Kuvvetleri Komutan Cemal Gürsel’in hükümetle sürekli çatışması",
+        "DP’nin ülke sorunlarına çözüm üretmekte zorlanması ve siyasetin kilitlenmesi",
+        "Halkın askerlerden müdahale talebinde bulunması",
+        "Demokrat Parti’nin orduda yeni bir teşkilatlanmaya gitmesi",
+        "Genelkurmay Başkanlığı’nın Milli Savunma Bakanlığı’na bağlanması"
+      ],
+      "answer": 1,
+      "why": "Arşiv metninde işaretli seçenek: DP’nin ülke sorunlarına çözüm üretmekte zorlanması ve siyasetin kilitlenmesi",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-11",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 11",
+      "stem": "Aşağıdakilerden hangisi 12 Temmuz Beyannamesi’nin sonuçları arasında yer almaz?",
+      "options": [
+        "Muhalefete sahip çıkılması",
+        "Başbakan Recep Peker'in istifa etmesi",
+        "CHP içinde çok partili dönemin ruhunu anlamayan kişilerin tasfiye edilmesi",
+        "Celal Bayar'ın DP başkanlığından istifa etmesi",
+        "DP'den ayrılan milletvekillerinin Millet Partisine geçmeleri"
+      ],
+      "answer": 3,
+      "why": "Arşiv metninde işaretli seçenek: Celal Bayar'ın DP başkanlığından istifa etmesi",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-12",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 12",
+      "stem": "16 Şubat 1950’de kabul edilen Yeni Seçim Kanunu’nun temsilde adaletsizliğe sebep olabilecek maddesi aşağıdakilerden hangisidir?",
+      "options": [
+        "Seçimlerde çoğunluk sisteminin uygulanması",
+        "Siyasi partilerin sandık başında temsilci bulundurabilmeleri",
+        "İlk kez gizli oy- açık sayım uygulaması",
+        "Seçimlere yargı denetiminin getirilmesi",
+        "Tek dereceli seçim sisteminin uygulanması"
+      ],
+      "answer": 0,
+      "why": "Arşiv metninde işaretli seçenek: Seçimlerde çoğunluk sisteminin uygulanması",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-13",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 13",
+      "stem": "Balkan Antantı ve Sadabad Paktı aşağıdaki devletlerden hangilerinin saldırgan politikalarına karşı oluşturulmuştur?",
+      "options": [
+        "Rusya-Almanya",
+        "İtalya-Fransa",
+        "Yugoslavya-İran",
+        "Japonya-Fransa",
+        "Almanya-İtalya"
+      ],
+      "answer": 4,
+      "why": "Arşiv metninde işaretli seçenek: Almanya-İtalya",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-14",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 14",
+      "stem": "Aşağıdakilerden hangisi Türkiye’nin Milletler Cemiyeti’ne davet edilmesinin sebepleri arasında yer almaz?",
+      "options": [
+        "Atatürk Dönemi Türk dış politikasının barışçılık esasına dayanması",
+        "Türkiye’nin dünya barışını korumak adına üzerine düşen çabayı göstermesi",
+        "Türkiye’nin zamanla kendisine güven duyulan bir devlet haline gelmesi",
+        "Sovyet Rusya ile yakından ilgilenmesi ve ortak politika geliştirmesi",
+        "Türkiye’nin Lozan sonrasında başarılı ve dengeli bir siyaset yürütmesi"
+      ],
+      "answer": 3,
+      "why": "Arşiv metninde işaretli seçenek: Sovyet Rusya ile yakından ilgilenmesi ve ortak politika geliştirmesi",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-15",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "savas"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 15",
+      "stem": "Aşağıdakilerden hangisi II. Dünya Savaşı’nın sonuçlarından biri değildir?",
+      "options": [
+        "ABD savaş sonrasında kurulan düzenin en önemli aktörü oldu.",
+        "Milletler Cemiyeti kuruldu.",
+        "Nazizm ve Faşizm gibi totaliter rejimler yıkıldı.",
+        "Japonya'ya atom bombası atıldı.",
+        "Almanya ikiye ayrıldı."
+      ],
+      "answer": 1,
+      "why": "Arşiv metninde işaretli seçenek: Milletler Cemiyeti kuruldu.",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-16",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 16",
+      "stem": "Aşağıdakilerden hangisi 27 Mayıs 1960 darbesinin sebepleri arasında yer almaz?",
+      "options": [
+        "Cemal Gürsel’in hükümetle çatışması",
+        "DP’nin siyaseti tıkaması",
+        "Halkın askerlerden müdahale talebinde bulunması",
+        "DP’nin orduda teşkilatlanmaya gitmesi",
+        "Genelkurmay’ın bakanlığa bağlanması"
+      ],
+      "answer": 2,
+      "why": "Arşiv metninde işaretli seçenek: Halkın askerlerden müdahale talebinde bulunması",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-17",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 17",
+      "stem": "Aşağıdakilerden hangisi 12 Temmuz Beyannamesi’nin sonuçları arasında yer almaz?",
+      "options": [
+        "Muhalefete destek verilmesi",
+        "Recep Peker’in istifası",
+        "CHP içindeki otoriter kanadın tasfiyesi",
+        "Celal Bayar’ın DP başkanlığından ayrılması",
+        "DP’den ayrılanların Millet Partisi’ne geçmesi"
+      ],
+      "answer": 3,
+      "why": "Arşiv metninde işaretli seçenek: Celal Bayar’ın DP başkanlığından ayrılması",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-18",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 18",
+      "stem": "1950 Seçim Kanunu’nda temsilde adaletsizliğe neden olan uygulama aşağıdakilerden hangisidir?",
+      "options": [
+        "Çoğunluk sisteminin benimsenmesi",
+        "Sandık başı temsilcilik hakkı",
+        "Gizli oy – açık sayım uygulaması",
+        "Yargı denetiminin uygulanması",
+        "Tek dereceli seçim sistemi"
+      ],
+      "answer": 0,
+      "why": "Arşiv metninde işaretli seçenek: Çoğunluk sisteminin benimsenmesi",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-19",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 19",
+      "stem": "Balkan Antantı ve Sadabad Paktı aşağıdaki ülkelerden hangilerinin saldırgan politikalarına karşı oluşturulmuştur?",
+      "options": [
+        "Rusya-Almanya",
+        "İtalya-Fransa",
+        "Yugoslavya-İran",
+        "Japonya-Fransa",
+        "Almanya-İtalya"
+      ],
+      "answer": 4,
+      "why": "Arşiv metninde işaretli seçenek: Almanya-İtalya",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-sorular-20",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "2 Haziran 2025 · Final soruları · Soru 20",
+      "stem": "Aşağıdakilerden hangisi Türkiye’nin Milletler Cemiyeti’ne davet edilmesinin nedenleri arasında yer almaz?",
+      "options": [
+        "Barışçıl dış politika",
+        "Dünya barışına katkı",
+        "Güvenilir devlet olması",
+        "Sovyetlerle ortak politika yürütmesi",
+        "Lozan sonrası denge siyaseti"
+      ],
+      "answer": 3,
+      "why": "Arşiv metninde işaretli seçenek: Sovyetlerle ortak politika yürütmesi",
+      "paper": "exams/archive/final-2025-sorular.md",
+      "sources": [
+        "final-2025-sorular"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-1",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 1 · ATA.pdf s. 1",
+      "stem": "1930’lu yıllarda Almanya ve İtalya’nın Avrupa’da ve Akdeniz’de tehlike oluşturması ve II. Dünya Savaşı’nın çıkma ihtimalinin belirlenmesi, Türkiye için öncelikle aşağıdakilerden hangisini gerekli kılmıştır?",
+      "options": [
+        "NATO’ya üye olmayı",
+        "Boğazlardan tam egemenliği sağlamayı",
+        "II. Dünya Savaşı’na katılmayı",
+        "Rusya ile ittifak anlaşması imzalamayı",
+        "Balkan Paktı’nı imzalamayı"
+      ],
+      "answer": 1,
+      "why": "Arşiv metninde işaretli seçenek: Boğazlardan tam egemenliği sağlamayı",
+      "paper": "exams/archive/final-2025.pdf#page=1",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-2",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 2 · ATA.pdf s. 1",
+      "stem": "Aşağıdaki inkılap ve düzenlemelerin hangisi eğitimle ilgili değildir?",
+      "options": [
+        "Öğretimin Birleştirilmesi Kanunu’nun (Tevhid-i Tedrisat) çıkarılması",
+        "Yeni Türk Alfabesinin kabul edilmesi",
+        "Millet Mekteplerinin açılması",
+        "Eğitim teşkilatı hakkında kanun çıkarılması",
+        "Soyadı Kanunu’nun çıkarılması"
+      ],
+      "answer": 4,
+      "why": "Arşiv metninde işaretli seçenek: Soyadı Kanunu’nun çıkarılması",
+      "paper": "exams/archive/final-2025.pdf#page=1",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-3",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 3 · ATA.pdf s. 2",
+      "stem": "Eğitimin birleştirilmesi, ulusal ve çağdaş nitelikte okulların açılması hangi yasa ile kabul edilmiştir?",
+      "options": [
+        "Takrir-i Sükûn",
+        "Tevhid-i Tedrisat",
+        "Tekâlif-i Milliye",
+        "Misak-ı İktisadi",
+        "Harf İnkılabı"
+      ],
+      "answer": 1,
+      "why": "Arşiv metninde işaretli seçenek: Tevhid-i Tedrisat",
+      "paper": "exams/archive/final-2025.pdf#page=2",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-4",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 4 · ATA.pdf s. 2",
+      "stem": "- Topraksız çiftçinin topraklandırılmaya çalışılması - Tarım bölgelerinin oluşturulması - Tohum ıslah istasyonlarının açılması Atatürk Dönemi’nde tarım alanında yapılan çalışmalar incelendiğinde; I. Sosyal eşitliğin sağlanmaya çalışıldığı II. Tarımın örgütlenmek istendiği III. Modern tarımı teşvik edildiği yargılarından hangisine ya da hangilerine ulaşılabilir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "why": "Arşiv metninde işaretli seçenek: I, II ve III",
+      "paper": "exams/archive/final-2025.pdf#page=2",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-5",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 5 · ATA.pdf s. 3",
+      "stem": "Atatürk, milli ekonominin temelini tarım olarak görmüş, bunun için de kırsal kalkınmaya büyük önem vermiştir. Aşağıdakilerden hangisi Atatürk Dönemi’nde tarım alanında yapılan çalışmalardan biri değildir?",
+      "options": [
+        "Aşar vergisi kaldırıldı",
+        "Gümrük vergileri artırıldı",
+        "Çiftçilerin traktör kullanımı teşvik edildi",
+        "Ziraat Bankası’nın çiftçiye verdiği kredi miktarı artırıldı",
+        "Ucuz tarım makineleri dağıtıldı"
+      ],
+      "answer": 1,
+      "why": "Arşiv metninde işaretli seçenek: Gümrük vergileri artırıldı",
+      "paper": "exams/archive/final-2025.pdf#page=3",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-6",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 6 · ATA.pdf s. 4",
+      "stem": "Paris Barış Konferansı sonucunda kurulan Milletler Cemiyeti'nin zamanla önemini yitirmesinde; I. II. Dünya Savaşı’nın çıkmasını önleyememesi II. Avrupalı devletlerin çıkarlarına hizmet etmesi III. Yaptırım gücünden yoksun olması durumlarından hangisi ya da hangileri etkili olmuştur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "why": "Arşiv metninde işaretli seçenek: I, II ve III",
+      "paper": "exams/archive/final-2025.pdf#page=4",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-8",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 8 · ATA.pdf s. 5",
+      "stem": "Türk Medeni Kanunu’nun kabul edilmesi; I. Laiklik II. Halkçılık III. Devletçilik ilkelerinden hangisi ya da hangileri ile ilgilidir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "II ve III"
+      ],
+      "answer": 3,
+      "why": "Arşiv metninde işaretli seçenek: I ve II",
+      "paper": "exams/archive/final-2025.pdf#page=5",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-9",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 9 · ATA.pdf s. 5",
+      "stem": "Türkiye Cumhuriyeti, “Yurtta sulh, cihanda sulh” ilkesi doğrultusunda hangi uluslararası organizasyona katılmıştır?",
+      "options": [
+        "NATO",
+        "Milletler Cemiyeti",
+        "Bağdat Paktı",
+        "Varşova Paktı",
+        "Avrupa Ekonomik Topluluğu"
+      ],
+      "answer": 1,
+      "why": "Arşiv metninde işaretli seçenek: Milletler Cemiyeti",
+      "paper": "exams/archive/final-2025.pdf#page=5",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-11",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 11 · ATA.pdf s. 6",
+      "stem": "Aşağıdakilerden hangisi laiklik ilkesinin bütünleyici ilkesidir?",
+      "options": [
+        "Akılcılık ve bilimsellik",
+        "Milli birlik ve beraberlik",
+        "Bağımsızlık",
+        "Barışçılık",
+        "İnsan ve insanlık sevgisi"
+      ],
+      "answer": 0,
+      "why": "Arşiv metninde işaretli seçenek: Akılcılık ve bilimsellik",
+      "paper": "exams/archive/final-2025.pdf#page=6",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-12",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 12 · ATA.pdf s. 7",
+      "stem": "Aşağıdakilerden hangisi Dörtlü Takrir’i imzalamamıştır?",
+      "options": [
+        "İsmet İnönü",
+        "Celal Bayar",
+        "Adnan Menderes",
+        "Refik Koraltan",
+        "Fuat Köprülü"
+      ],
+      "answer": 0,
+      "why": "Arşiv metninde işaretli seçenek: İsmet İnönü",
+      "paper": "exams/archive/final-2025.pdf#page=7",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-16",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 16 · ATA.pdf s. 8",
+      "stem": "14 Mayıs 1950 seçimlerinin, Türk Demokrasisi tarihi bakımından önemi nedir?",
+      "options": [
+        "Cumhurbaşkanının değişmesi",
+        "Adnan Menderes’in başbakan olması",
+        "CHP’nin yüksek bir oy alması",
+        "Demokrat Parti’nin 16 vilayet dışında tüm bölgelerde seçime katılması",
+        "İlk kez iktidarın serbest bir seçimle muhalefete geçmesi"
+      ],
+      "answer": 4,
+      "why": "Arşiv metninde işaretli seçenek: İlk kez iktidarın serbest bir seçimle muhalefete geçmesi",
+      "paper": "exams/archive/final-2025.pdf#page=8",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-17",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 17 · ATA.pdf s. 8",
+      "stem": "Demokrat Parti’nin, muhalefetin faaliyetlerini araştırmak için kurduğu komisyon aşağıdakilerden hangisidir?",
+      "options": [
+        "Siyasi Partiler Komisyonu",
+        "İnsan Hakları Komisyonu",
+        "Muhalefeti Araştırma Komisyonu",
+        "Tahkikat Komisyonu",
+        "Anayasa Komisyonu"
+      ],
+      "answer": 3,
+      "why": "Arşiv metninde işaretli seçenek: Tahkikat Komisyonu",
+      "paper": "exams/archive/final-2025.pdf#page=8",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-18",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "secimler"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 18 · ATA.pdf s. 9",
+      "stem": "1950 yılındaki seçim sonuçlarına göre sırasıyla meclis başkanı, cumhurbaşkanı, başbakan isimleri aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "Fuat Köprülü - Celal Bayar - Adnan Menderes",
+        "Fuat Köprülü - Adnan Menderes - Celal Bayar",
+        "Refik Koraltan - Celal Bayar - Adnan Menderes",
+        "Refik Koraltan - Adnan Menderes - Celal Bayar",
+        "Celal Bayar - Refik Koraltan - Adnan Menderes"
+      ],
+      "answer": 2,
+      "why": "Arşiv metninde işaretli seçenek: Refik Koraltan - Celal Bayar - Adnan Menderes",
+      "paper": "exams/archive/final-2025.pdf#page=9",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-19",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 19 · ATA.pdf s. 10",
+      "stem": "Aşağıdakilerden hangisi 1923-1930 yılları arasında Türk dış politikasının başlıca faaliyet alanını oluşturmaktadır?",
+      "options": [
+        "Boğazları denetim altına almak",
+        "Milletler Cemiyeti’ne üye olmak",
+        "Hatay sorununu çözmek",
+        "Lozan Antlaşması’ndan kalan sorunları gidermek",
+        "Bölgesel paktlar oluşturmak"
+      ],
+      "answer": 3,
+      "why": "Arşiv metninde işaretli seçenek: Lozan Antlaşması’ndan kalan sorunları gidermek",
+      "paper": "exams/archive/final-2025.pdf#page=10",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "final-2025-aciklamali-20",
+      "type": "mcq",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "dis-politika"
+      ],
+      "ref": "2 Haziran 2025 · Açıklamalı final metni · Soru 20 · ATA.pdf s. 10",
+      "stem": "Aşağıdakilerden hangisi Milletler Cemiyeti’nin neden kurulduğuna örnek gösterilemez?",
+      "options": [
+        "Savaşın geride bıraktığı acı tecrübeleri yeniden yaşamamak",
+        "Dünya devletlerinin kutuplaşmasını sağlamak",
+        "Anlaşmazlıkları barışçıl yollarla çözmek",
+        "Uluslararası iş birliğini geliştirmek",
+        "Dünya barışını korumak"
+      ],
+      "answer": 1,
+      "why": "Arşiv metninde işaretli seçenek: Dünya devletlerinin kutuplaşmasını sağlamak",
+      "paper": "exams/archive/final-2025.pdf#page=10",
+      "sources": [
+        "final-2025-aciklamali",
+        "final-2025"
+      ]
+    },
+    {
+      "id": "test-1",
+      "type": "mcq",
+      "exam": "practice",
+      "group": "test",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Vize çalışması · 1. ve 2. hafta testi · Soru 1",
+      "paper": "exams/archive/vize-test.docx",
+      "sources": [
+        "vize-test"
+      ],
+      "stem": "Sevr Antlaşması’nın hükümlerine göre Osmanlı Devleti hangi bölgede hâkimiyetini sürdürebilecekti?",
+      "options": [
+        "Tüm Anadolu",
+        "İstanbul ve Anadolu’nun küçük bir kısmı",
+        "Doğu Anadolu ve Trakya",
+        "Batı Anadolu ve İstanbul"
+      ],
+      "answer": 1,
+      "why": "Testin cevap anahtarı · B"
+    },
+    {
+      "id": "test-2",
+      "type": "mcq",
+      "exam": "practice",
+      "group": "test",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Vize çalışması · 1. ve 2. hafta testi · Soru 2",
+      "paper": "exams/archive/vize-test.docx",
+      "sources": [
+        "vize-test"
+      ],
+      "stem": "Sevr Antlaşması’nı imzalayanları TBMM neden vatan haini ilan etmiştir?",
+      "options": [
+        "İtilaf Devletleri ile iş birliği yaptıkları için",
+        "Türk milletinin bağımsızlığını tehlikeye attıkları için",
+        "Azınlıklara fazla hak verdikleri için",
+        "Ekonomik imtiyazlar tanıdıkları için"
+      ],
+      "answer": 1,
+      "why": "Testin cevap anahtarı · B"
+    },
+    {
+      "id": "test-3",
+      "type": "mcq",
+      "exam": "practice",
+      "group": "test",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Vize çalışması · 1. ve 2. hafta testi · Soru 3",
+      "paper": "exams/archive/vize-test.docx",
+      "sources": [
+        "vize-test"
+      ],
+      "stem": "Gümrü Antlaşması’nın önemi nedir?",
+      "options": [
+        "TBMM’nin ilk askeri başarısıdır.",
+        "Doğu Cephesi’nde ilk yenilgidir.",
+        "Osmanlı Devleti’nin son antlaşmasıdır.",
+        "Sevr’in yürürlüğe girmesini sağlamıştır."
+      ],
+      "answer": 0,
+      "why": "Testin cevap anahtarı · A"
+    },
+    {
+      "id": "test-4",
+      "type": "mcq",
+      "exam": "practice",
+      "group": "test",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Vize çalışması · 1. ve 2. hafta testi · Soru 4",
+      "paper": "exams/archive/vize-test.docx",
+      "sources": [
+        "vize-test"
+      ],
+      "stem": "Maraş Savunması’nda düşmana ilk kurşunu atarak halkı harekete geçiren kişi kimdir?",
+      "options": [
+        "Şahin Bey",
+        "Yüzbaşı Ali Saip",
+        "Kazım Karabekir",
+        "Sütçü İmam"
+      ],
+      "answer": 3,
+      "why": "Testin cevap anahtarı · D"
+    },
+    {
+      "id": "test-5",
+      "type": "mcq",
+      "exam": "practice",
+      "group": "test",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Vize çalışması · 1. ve 2. hafta testi · Soru 5",
+      "paper": "exams/archive/vize-test.docx",
+      "sources": [
+        "vize-test"
+      ],
+      "stem": "Urfa Savunması’nı örgütleyip Fransızlara karşı direnişi yöneten komutan kimdir?",
+      "options": [
+        "Kazım Karabekir",
+        "Yüzbaşı Ali Saip",
+        "İsmet İnönü",
+        "Ali Fuat Cebesoy"
+      ],
+      "answer": 1,
+      "why": "Testin cevap anahtarı · B"
+    },
+    {
+      "id": "test-6",
+      "type": "mcq",
+      "exam": "practice",
+      "group": "test",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Vize çalışması · 1. ve 2. hafta testi · Soru 6",
+      "paper": "exams/archive/vize-test.docx",
+      "sources": [
+        "vize-test"
+      ],
+      "stem": "I. İnönü Savaşı’nın sonuçlarından biri aşağıdakilerden hangisidir?",
+      "options": [
+        "TBMM dağıldı.",
+        "Yunan ordusu Eskişehir’i ele geçirdi.",
+        "TBMM’nin düzenli ordusu ilk zaferini kazandı.",
+        "Mustafa Kemal görevden alındı."
+      ],
+      "answer": 2,
+      "why": "Testin cevap anahtarı · C"
+    },
+    {
+      "id": "test-7",
+      "type": "mcq",
+      "exam": "practice",
+      "group": "test",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Vize çalışması · 1. ve 2. hafta testi · Soru 7",
+      "paper": "exams/archive/vize-test.docx",
+      "sources": [
+        "vize-test"
+      ],
+      "stem": "1921 Anayasası’nın (Teşkilat-ı Esasiye) en önemli özelliği nedir?",
+      "options": [
+        "İlk laik anayasadır.",
+        "İlk kez \"Türk Devleti\" ifadesi kullanılmıştır.",
+        "Başkanlık sistemini getirmiştir.",
+        "Saltanat yeniden kabul edilmiştir."
+      ],
+      "answer": 1,
+      "why": "Testin cevap anahtarı · B"
+    },
+    {
+      "id": "test-8",
+      "type": "mcq",
+      "exam": "practice",
+      "group": "test",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Vize çalışması · 1. ve 2. hafta testi · Soru 8",
+      "paper": "exams/archive/vize-test.docx",
+      "sources": [
+        "vize-test"
+      ],
+      "stem": "Londra Konferansı’nda TBMM’nin asıl amacı neydi?",
+      "options": [
+        "İtilaf Devletleri ile ittifak kurmak",
+        "Misak-ı Milli’yi dünyaya duyurmak ve TBMM’nin hukuksal varlığını kabul ettirmek",
+        "Sevr Antlaşması’nı kabul ettirmek",
+        "Yunanistan ile barış sağlamak"
+      ],
+      "answer": 1,
+      "why": "Testin cevap anahtarı · B"
+    },
+    {
+      "id": "test-9",
+      "type": "mcq",
+      "exam": "practice",
+      "group": "test",
+      "topics": [
+        "cepheler"
+      ],
+      "ref": "Vize çalışması · 1. ve 2. hafta testi · Soru 9",
+      "paper": "exams/archive/vize-test.docx",
+      "sources": [
+        "vize-test"
+      ],
+      "stem": "Afganistan ile yapılan dostluk antlaşmasının en önemli sonucu nedir?",
+      "options": [
+        "Afganistan, TBMM’yi tanıyan ilk İslam devleti oldu.",
+        "Osmanlı Devleti yeniden güçlendi.",
+        "Ekonomik imtiyazlar elde edildi.",
+        "Afganistan savaş tazminatı ödedi."
+      ],
+      "answer": 0,
+      "why": "Testin cevap anahtarı · A"
+    },
+    {
+      "id": "test-10",
+      "type": "mcq",
+      "exam": "practice",
+      "group": "test",
+      "topics": [
+        "ilkeler"
+      ],
+      "ref": "Vize çalışması · 1. ve 2. hafta testi · Soru 10",
+      "paper": "exams/archive/vize-test.docx",
+      "sources": [
+        "vize-test"
+      ],
+      "stem": "İstiklal Marşı hangi ilkelerle doğrudan ilişkilidir?",
+      "options": [
+        "Devletçilik ve Halkçılık",
+        "Bağımsızlık ve Milliyetçilik",
+        "Laiklik ve İnkılapçılık",
+        "Cumhuriyetçilik ve Devletçilik"
+      ],
+      "answer": 1,
+      "why": "Testin cevap anahtarı · B"
+    }
+  ]
+}

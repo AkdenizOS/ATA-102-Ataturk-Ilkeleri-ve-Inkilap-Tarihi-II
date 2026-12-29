@@ -1,0 +1,42 @@
+<header class="lesson-head">
+<span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/ATA-102-Ataturk-Ilkeleri-ve-Inkilap-Tarihi-II/blob/main/resources/slides/hafta-1-2.pdf">1-2. hafta (PDF)</a> · <a href="https://github.com/AkdenizOS/ATA-102-Ataturk-Ilkeleri-ve-Inkilap-Tarihi-II/blob/main/resources/slides/hafta-3.pdf">3. hafta (PDF)</a> · <a href="https://github.com/AkdenizOS/ATA-102-Ataturk-Ilkeleri-ve-Inkilap-Tarihi-II/blob/main/resources/slides/hafta-3-4.pdf">3-4. hafta (PDF)</a> · <a href="https://github.com/AkdenizOS/ATA-102-Ataturk-Ilkeleri-ve-Inkilap-Tarihi-II/blob/main/resources/slides/hafta-4-devam.pdf">4. hafta devam (PDF)</a>
+<h1>Cephelerden Mudanya’ya</h1>
+<p class="lead">Bir ordunun ilerleyişini durdurmak ile çatışmayı resmen durdurmak arasında hangi adımlar var?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="cepheler-1" data-min="3">
+<h2>Doğu ve Güney</h2>
+<p class="box box--rule">1920’de Kâzım Karabekir komutasındaki birliklerin doğudaki başarısını Gümrü Antlaşması izledi. Güneyde ise Maraş ve Urfa gibi şehirlerde yerel direniş öne çıktı.</p>
+<p class="box box--intuition">Urfa’da Ali Saip’i, Maraş’ta Sütçü İmam’ı hatırla. İki isim de aynı cephede farklı şehirlerle bağlantılıdır.</p>
+</section>
+<section class="lsec" id="cepheler-2" data-min="3">
+<h2>Batı’da savunma</h2>
+<p class="box box--rule">1921’de İnönü muharebeleri düzenli ordunun gücünü gösterdi. Kütahya-Eskişehir yenilgileri üzerine ordu Sakarya’nın doğusuna çekildi. Bu karar zaman kazandırdı.</p>
+<p class="box box--example">Sakarya’da alan savunması (defence in depth) bir mevzi kaybedildiğinde geride yeniden direnebilmeyi öngörüyordu.</p>
+<div class="quiz" id="cepheler-test-1">
+<p class="quiz__q">Gümrü hangi cepheyle ilgilidir?</p>
+<button class="quiz__opt" data-correct>Doğu<span class="why">Karabekir’in harekâtı doğudaydı.</span></button>
+<button class="quiz__opt">Güney<span class="why">Karabekir’in harekâtı doğudaydı.</span></button>
+</div>
+<div id="cepheler-adim" style="border-left: 3px solid var(--accent)"></div>
+</section>
+<section class="lsec" id="cepheler-3" data-min="3">
+<h2>Taarruz ve ateşkes</h2>
+<p class="box box--rule">1922’de Büyük Taarruz Yunan ordusunu geri çekilmeye zorladı. Mudanya Ateşkesi (armistice) Doğu Trakya’nın savaşılmadan devrinin yolunu açtı.</p>
+<p class="box box--trap">Ateşkes çatışmayı durdurur. Kapitülasyonlar gibi hukuki sorunları çözmek için barış görüşmelerini beklemek gerekir.</p>
+<div class="quiz" id="cepheler-test-2">
+<p class="quiz__q">Mudanya nihai barış antlaşması mıydı?</p>
+<button class="quiz__opt">Evet<span class="why">Nihai barış Lozan’da imzalandı.</span></button>
+<button class="quiz__opt" data-correct>Hayır<span class="why">Nihai barış Lozan’da imzalandı.</span></button>
+</div>
+</section>
+</article>
+<script>
+Lab.stepper(document.getElementById("cepheler-adim"), {
+  title: "Sıradaki gelişmeyi tahmin et",
+  frames: [["Ocak 1921", "I. İnönü", "Düzenli ordu batıda ilk zaferini kazandı."], ["Eylül 1921", "Sakarya", "Yunan ilerleyişi durdu."], ["Ağustos 1922", "Büyük Taarruz", "Türk ordusu stratejik taarruza geçti."], ["Ekim 1922", "Mudanya", "Silahlı mücadeleden görüşmelere geçildi."]].map(([date, event, caption]) => ({date, event, caption})),
+  render(frame, index, stage) {
+    stage.textContent = frame.date + " · " + frame.event;
+  }
+});
+</script>

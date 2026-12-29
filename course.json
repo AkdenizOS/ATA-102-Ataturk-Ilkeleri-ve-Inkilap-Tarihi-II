@@ -1,0 +1,271 @@
+{
+  "version": 2,
+  "code": "ATA 102",
+  "slug": "ata-102",
+  "repo": "ATA-102-Ataturk-Ilkeleri-ve-Inkilap-Tarihi-II",
+  "title": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "program": "cse",
+  "year": 1,
+  "lead": "Millî Mücadele cephelerinden 1960’a uzanan süreçte askerî kararların, inkılapların ve seçimlerin sonuçlarını karşılaştır.",
+  "start": {
+    "title": "İlk dersten başla",
+    "page": "?konu=cepheler"
+  },
+  "parts": [
+    {
+      "title": "Vize · Millî Mücadele ve Cumhuriyet",
+      "exam": "vize",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "cepheler",
+          "title": "Cephelerden Mudanya’ya",
+          "file": "lessons/cepheler.html",
+          "min": 9,
+          "desc": "Bir ordunun ilerleyişini durdurmak ile çatışmayı resmen durdurmak arasında hangi adımlar var?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "lozan",
+          "title": "Lozan’da çözülen ve ertelenen sorunlar",
+          "file": "lessons/lozan.html",
+          "min": 9,
+          "desc": "Bir müzakerenin sonucunu anlamak için her başlıkta son kararı kimin verdiğini sor."
+        },
+        {
+          "kind": "lesson",
+          "slug": "cumhuriyet",
+          "title": "Meclisten kabineye, tek partiden muhalefete",
+          "file": "lessons/cumhuriyet.html",
+          "min": 9,
+          "desc": "Bir hükümet kurulamıyorsa sorun bakanların nasıl seçildiğinde olabilir mi?"
+        }
+      ]
+    },
+    {
+      "title": "Final · Dönüşüm ve demokrasi",
+      "exam": "final",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "dis-politika",
+          "title": "Lozan sonrasında dış politika",
+          "file": "lessons/dis-politika.html",
+          "min": 9,
+          "desc": "Bir sınır anlaşmazlığıyla Boğazların güvenliği neden farklı diplomatik yollar gerektirdi?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "ilkeler",
+          "title": "İnkılapları altı ilkeyle okumak",
+          "file": "lessons/ilkeler.html",
+          "min": 9,
+          "desc": "Bir okulun yönetimiyle sınıfta kullanılan alfabe aynı kanunla mı değişti?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "savas",
+          "title": "İnönü döneminde savaş ve ekonomi",
+          "file": "lessons/savas.html",
+          "min": 9,
+          "desc": "Cephede savaşmayan bir ülkede ekmek neden karneye bağlanır?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "secimler",
+          "title": "Dörtlü Takrir’den 27 Mayıs’a",
+          "file": "lessons/secimler.html",
+          "min": 9,
+          "desc": "Oylar gizli sayılırsa seçmen sonucu nasıl denetler?"
+        }
+      ]
+    },
+    {
+      "title": "Tekrar",
+      "items": [
+        {
+          "kind": "questions",
+          "title": "Soru bankası ve arşiv"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "group": "Kitap",
+      "title": "Atatürk İlkeleri ve İnkılap Tarihi II",
+      "file": "resources/books/ata-102.pdf"
+    },
+    {
+      "group": "Ders bilgisi",
+      "title": "Ders bilgi formu",
+      "file": "resources/ders-bilgi-formu.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Atatürk dönemi dış politikası",
+      "file": "resources/notes/ataturk-donemi-dis-politika.pptx"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Dış politika",
+      "file": "resources/notes/dis-politika.pptx"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Final duyurusu",
+      "file": "resources/notes/final-duyurusu.txt"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 1-2",
+      "file": "resources/notes/hafta-1-2.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 1",
+      "file": "resources/notes/hafta-1.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 10",
+      "file": "resources/notes/hafta-10.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 11",
+      "file": "resources/notes/hafta-11.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 12",
+      "file": "resources/notes/hafta-12.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 13",
+      "file": "resources/notes/hafta-13.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 14",
+      "file": "resources/notes/hafta-14.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 3",
+      "file": "resources/notes/hafta-3.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 4",
+      "file": "resources/notes/hafta-4.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 5",
+      "file": "resources/notes/hafta-5.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 6",
+      "file": "resources/notes/hafta-6.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 7",
+      "file": "resources/notes/hafta-7.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 8",
+      "file": "resources/notes/hafta-8.pdf"
+    },
+    {
+      "group": "Ders notları",
+      "title": "Hafta 9",
+      "file": "resources/notes/hafta-9.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 1-2",
+      "file": "resources/slides/hafta-1-2.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 10",
+      "file": "resources/slides/hafta-10.pptx"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 11",
+      "file": "resources/slides/hafta-11.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 12",
+      "file": "resources/slides/hafta-12.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 13",
+      "file": "resources/slides/hafta-13.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 14",
+      "file": "resources/slides/hafta-14.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 15",
+      "file": "resources/slides/hafta-15.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 3-4",
+      "file": "resources/slides/hafta-3-4.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 3",
+      "file": "resources/slides/hafta-3.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 4 devam",
+      "file": "resources/slides/hafta-4-devam.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 5 devam",
+      "file": "resources/slides/hafta-5-devam.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 5",
+      "file": "resources/slides/hafta-5.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 6 devam",
+      "file": "resources/slides/hafta-6-devam.pptx"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 6",
+      "file": "resources/slides/hafta-6.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 9 devam",
+      "file": "resources/slides/hafta-9-devam.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "Hafta 9",
+      "file": "resources/slides/hafta-9.pdf"
+    }
+  ],
+  "questions": "exams/questions.json"
+}

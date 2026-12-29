@@ -1,0 +1,42 @@
+<header class="lesson-head">
+<span class="chip chip--final">Final</span> <a href="https://github.com/AkdenizOS/ATA-102-Ataturk-Ilkeleri-ve-Inkilap-Tarihi-II/blob/main/resources/slides/hafta-14.pdf">14. hafta (PDF)</a> · <a href="https://github.com/AkdenizOS/ATA-102-Ataturk-Ilkeleri-ve-Inkilap-Tarihi-II/blob/main/resources/slides/hafta-15.pdf">15. hafta (PDF)</a>
+<h1>Dörtlü Takrir’den 27 Mayıs’a</h1>
+<p class="lead">Oylar gizli sayılırsa seçmen sonucu nasıl denetler?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="secimler-1" data-min="3">
+<h2>Parti içi itiraz</h2>
+<p class="box box--rule">1945’te Bayar, Menderes, Köprülü ve Koraltan CHP grubuna Dörtlü Takrir’i sundu. Daha geniş siyasi denetim isteyen önerge reddedildi. Dört isim 1946’da Demokrat Partiyi kurdu.</p>
+<p class="box box--intuition">Savaş sonrası ilk muhalefet partisi sorulursa 1945’te Nuri Demirağ’ın kurduğu Millî Kalkınma Partisini hatırla.</p>
+</section>
+<section class="lsec" id="secimler-2" data-min="3">
+<h2>Sandık ve sandalye</h2>
+<p class="box box--rule">1946’daki açık oy ve gizli sayım uygulaması güven tartışması yarattı. 1950’de gizli oy (secret ballot), açık sayım ve yargı güvencesiyle yapılan seçimi DP kazandı. İktidar seçimle el değiştirdi.</p>
+<p class="box box--example">Bir ilde A listesi 51, B listesi 49 oy alsın. Liste çoğunluğunda A beş sandalyenin tamamını kazanabilir. Oy payı $51/100$ iken sandalye payı $5/5$ olur.</p>
+<div class="quiz" id="secimler-test-1">
+<p class="quiz__q">Dörtlü Takrir hangi parti grubuna sunuldu?</p>
+<button class="quiz__opt" data-correct>CHP<span class="why">DP önergeden sonra kuruldu.</span></button>
+<button class="quiz__opt">DP<span class="why">DP önergeden sonra kuruldu.</span></button>
+</div>
+<div id="secimler-adim" style="border-left: 3px solid var(--accent)"></div>
+</section>
+<section class="lsec" id="secimler-3" data-min="3">
+<h2>Gerilimin artması</h2>
+<p class="box box--rule">DP 1954 ve 1957 seçimlerini de kazandı. 1960’ta muhalefet ve basının faaliyetlerini incelemek üzere kurulan Tahkikat Komisyonunun yetkileri gerilimi artırdı. 27 Mayıs’ta ordu yönetime el koydu.</p>
+<p class="box box--trap">İktidarın 1950’de sandıkla, 1960’ta askerî müdahaleyle değiştiğini ayır. 1961 Anayasası çift meclis ve Anayasa Mahkemesi getirdi.</p>
+<div class="quiz" id="secimler-test-2">
+<p class="quiz__q">1950’de gizlilik hangi aşamadaydı?</p>
+<button class="quiz__opt">Sayım<span class="why">Seçmenin tercihi gizli, sayım açıktı.</span></button>
+<button class="quiz__opt" data-correct>Oy verme<span class="why">Seçmenin tercihi gizli, sayım açıktı.</span></button>
+</div>
+</section>
+</article>
+<script>
+Lab.stepper(document.getElementById("secimler-adim"), {
+  title: "Sıradaki gelişmeyi tahmin et",
+  frames: [["1945", "Dörtlü Takrir", "Parti içinde denetim talebi dile getirildi."], ["1946", "DP ve seçim", "Açık oy tercihlerin gizliliğini zedeledi."], ["1950", "İktidar değişimi", "Gizli oy seçmeni, açık sayım sonucu korudu."], ["1960", "27 Mayıs", "Askerî müdahale DP iktidarını sona erdirdi."]].map(([date, event, caption]) => ({date, event, caption})),
+  render(frame, index, stage) {
+    stage.textContent = frame.date + " · " + frame.event;
+  }
+});
+</script>
